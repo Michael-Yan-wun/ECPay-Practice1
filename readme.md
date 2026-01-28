@@ -164,6 +164,7 @@ let base_param = {
 - [綠界官方 Node.js SDK](https://github.com/ECPay/ECPayAIO_Node.js)
 - [綠界測試後台](https://vendor-stage.ecpay.com.tw/)
 - [綠界 API 文件](https://developers.ecpay.com.tw/)
+- 使用綠界提供的[測試信用卡卡號](https://developers.ecpay.com.tw/2856/)進行模擬支付。
 
 ---
 
